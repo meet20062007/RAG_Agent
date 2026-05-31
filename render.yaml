@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: phase-a-ai-agent-pipeline
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn agent_pipeline.web:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: EMAIL_DELIVERY_MODE
+        value: outbox
+      - key: EMBEDDING_MODE
+        value: local
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: GEMINI_API_KEY
+        sync: false

@@ -1,0 +1,10 @@
+Company: Console Analytics Private Limited
+Reporting period: Q3 FY2026
+
+Revenue for Q3 was 1.8 crore rupees, up from 1.4 crore rupees in Q2. The increase came from two new enterprise subscriptions and higher renewal rates from existing customers.
+
+Monthly operating expenses are approximately 42 lakh rupees. Payroll is the largest expense at 25 lakh rupees per month, followed by cloud infrastructure at 7 lakh rupees per month, sales and marketing at 6 lakh rupees per month, and general administration at 4 lakh rupees per month.
+
+Cash on hand at the end of Q3 was 2.1 crore rupees. If spending remains unchanged and collections do not improve, the company has roughly five months of runway. Management identified delayed enterprise receivables as the main short-term cash-flow risk.
+
+The recommended action is to accelerate receivables collection, pause non-essential marketing experiments, and review cloud infrastructure commitments before the next billing cycle.
